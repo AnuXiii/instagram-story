@@ -38,31 +38,6 @@ This project is a client-side clone of the "Stories" feature found in popular so
 
 ---
 
-## Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) (v16 or higher recommended)
-
-### Setup
-
-1. Clone this repository:
-   ```sh
-   git clone <your-repo-url>
-   cd instagram-story
-   ```
-2. Install dependencies:
-   ```sh
-   npm install
-   ```
-3. Start the development server:
-   ```sh
-   npm run dev
-   ```
-4. Open [http://localhost:5173](http://localhost:5173) in your browser.
-
----
-
 ## Project Structure
 
 - `src/` - Main source code
